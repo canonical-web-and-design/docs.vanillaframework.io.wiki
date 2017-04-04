@@ -45,7 +45,7 @@ If you need to edit this and restart Apache with `sudo service apache2 reload`.
 
 This then proxies everything through to <http://127.0.0.1:8543/>, which should be run by `caddy`, as mentioned above. The config for caddy is at `/srv/docs.vanillaframework.io/Caddyfile`:
 
-``` json
+``` apache
 http://127.0.0.1:8543/en/, http://docs.vanillaframework.io:8543/en/ {
     ext .html
     root en/
